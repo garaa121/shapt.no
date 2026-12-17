@@ -1,0 +1,51 @@
+<main class="admin-page">
+  <div class="admin-bar">
+    <a class="logo" href="/"><img src="/icon.svg" width="38" height="38" alt="" />SHAPT</a>
+    <button id="logout" class="outline">Logg ut</button>
+  </div>
+  <h1 tabindex="-1">Administrasjon</h1>
+  <p>
+    Oppdragene lagres kryptert i denne nettleseren. SMS-forespørsler legges ikke til automatisk. Bruk
+    referanser uten navn, telefonnummer, adresse eller andre personopplysninger.
+  </p>
+  <p class="small">Oversikten låses etter 15 minutter uten aktivitet.</p>
+  <div class="price-grid">
+    <form id="task" autocomplete="off">
+      <h3>Nytt oppdrag</h3>
+      <label
+        >Oppdragsreferanse<input required name="ref" maxlength="60" placeholder="F.eks. Oppdrag 001" />
+      </label>
+      <label
+        >Tjeneste<select name="service">
+          <option>Ruter og WiFi</option>
+          <option>Oppsett og IT-hjelp</option>
+          <option>Gammelt utstyr</option>
+          <option>Virus og sikkerhet</option>
+          <option>Annet</option>
+        </select>
+      </label>
+      <label>Ønsket dato<input type="date" name="date" /> </label>
+      <label>Avtalt pris (kr)<input type="number" min="0" step="1" name="price" /> </label>
+      <label
+        >Status<select name="status">
+          <option>Ny</option>
+          <option>Befaring avtalt</option>
+          <option>Tilbud gitt</option>
+          <option>Godkjent</option>
+          <option>Fullført</option>
+          <option>Avslått</option>
+        </select>
+      </label>
+      <button class="btn">Lagre oppdrag</button>
+    </form>
+    <div>
+      <h3>Oppdragsoversikt</h3>
+      <label>Søk<input id="search" placeholder="Søk etter referanse eller tjeneste" /> </label>
+      <p id="count"></p>
+      <div class="admin-list" id="list"></div>
+      <button class="secondary" id="export">Eksporter oversikt (JSON)</button>
+      <p class="small">Eksportfilen er ukryptert. Oppbevar den på et trygt sted.</p>
+      <p id="error" role="status"></p>
+    </div>
+  </div>
+</main>
