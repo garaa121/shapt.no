@@ -1,0 +1,10 @@
+{
+  "name": "shapt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "dev": "node scripts/dev.mjs"
+  }
+}
