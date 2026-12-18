@@ -192,3 +192,11 @@ footer .wrap{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
 @media(max-width:950px){nav{height:72px}#links{gap:14px}}
 @media(max-width:760px){nav{height:68px}.logo img{width:132px;max-height:44px}.hero-grid{padding:66px 0 58px}.hero h1{font-size:clamp(42px,10vw,64px)}.hero p.lead{font-size:17px}.cards article{min-height:0}}
 @media(max-width:540px){footer .logo img{width:145px}.hero-grid{padding:56px 0 48px}.hero h1{font-size:clamp(39px,10.4vw,54px)}.eyebrow{font-size:11px;letter-spacing:1px}}
+
+/* Trust strip contrast in both color themes */
+.trust{background:var(--band);color:var(--ink)}
+.trust span{color:var(--ink)}
+.trust svg{color:var(--blue);flex:0 0 auto}
+body.dark .trust{background:#17273c;color:#eaf0fa;border-color:#334560}
+body.dark .trust span{color:#eaf0fa}
+body.dark .trust svg{color:#ffcf33}
