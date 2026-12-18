@@ -214,3 +214,11 @@ body.dark .price{background:#fff!important;color:#10213b!important}
 body.dark .price .kicker{color:#896800!important;-webkit-text-fill-color:#896800!important}
 body.dark .price .amount{color:#10213b!important;-webkit-text-fill-color:#10213b!important}
 body.dark .price p{color:#52647b!important;-webkit-text-fill-color:#52647b!important}
+
+/* Replace the logo image with a text wordmark that matches the site. */
+.logo{display:inline-flex!important;align-items:center;gap:10px!important;width:auto;height:auto;padding:0!important;background:transparent!important;border:0;border-radius:0;overflow:visible;line-height:1;box-shadow:none!important}
+.logo img{display:none!important}
+.logo:before{content:"S";display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border-radius:9px 4px 9px 4px;background:#ffcc00;color:#090d14;font-size:23px;font-weight:950;font-style:italic;line-height:1}
+.logo:after{content:"SHAPT";color:var(--ink);font-size:24px;font-weight:900;letter-spacing:.04em;line-height:1}
+footer .logo:after{color:#fff}
+@media(max-width:760px){.logo:before{width:34px;height:34px;flex-basis:34px;font-size:21px}.logo:after{font-size:22px}}
