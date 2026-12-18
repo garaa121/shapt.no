@@ -200,3 +200,11 @@ footer .wrap{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
 body.dark .trust{background:#17273c;color:#eaf0fa;border-color:#334560}
 body.dark .trust span{color:#eaf0fa}
 body.dark .trust svg{color:#ffcf33}
+
+/* Keep the benefits row readable even when the page is in dark mode */
+.trust,
+body.dark .trust{background:#fff!important;color:#10213b!important}
+.trust .wrap span,
+body.dark .trust .wrap span{color:#10213b!important;-webkit-text-fill-color:#10213b!important}
+.trust .wrap span svg,
+body.dark .trust .wrap span svg{color:#8b6900!important}
