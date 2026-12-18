@@ -208,3 +208,9 @@ body.dark .trust{background:#fff!important;color:#10213b!important}
 body.dark .trust .wrap span{color:#10213b!important;-webkit-text-fill-color:#10213b!important}
 .trust .wrap span svg,
 body.dark .trust .wrap span svg{color:#8b6900!important}
+
+/* Keep the free assessment card readable in dark mode. */
+body.dark .price{background:#fff!important;color:#10213b!important}
+body.dark .price .kicker{color:#896800!important;-webkit-text-fill-color:#896800!important}
+body.dark .price .amount{color:#10213b!important;-webkit-text-fill-color:#10213b!important}
+body.dark .price p{color:#52647b!important;-webkit-text-fill-color:#52647b!important}
